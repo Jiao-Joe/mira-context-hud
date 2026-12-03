@@ -1,0 +1,7 @@
+{
+  "name": "mira-context-hud-dashboard",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Official Antigravity UI Sidecar for Qingjian panoramic context and account usage analytics"
+}

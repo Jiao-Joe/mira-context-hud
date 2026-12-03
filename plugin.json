@@ -1,0 +1,16 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "mira-context-hud",
+  "displayName": "青简全景看板",
+  "version": "1.0.0",
+  "description": "青简个人全景监控看板：上下文、Token、配额、分账号账本与输入框轻胶囊。基于 MIT 开源 context viewer 底座深度定制。",
+  "author": {
+    "name": "Jiao & Qingjian"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开青简全景看板",
+    "查看当前会话上下文占用、缓存命中率与 API 折算费用",
+    "汇总桌面端与 CLI 的 Token 历史用量、分账号消耗和模型配额"
+  ]
+}
